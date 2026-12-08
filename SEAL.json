@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-08T15:20:59.248749+00:00",
+  "stage": "before implementation and scoring",
+  "programs": 728,
+  "candidate_contexts": 864,
+  "files": {
+    "SOURCE_LEDGER.md": "fd2ac0940c3075ce834cf992f36e25d0fe4241e4eb2c93e48a1d5b1ec6936e8d",
+    "PROTOCOL.md": "3f572dc7a42dc31e25e64949d5daf71c70e3760233d1d1dff01a3f6bed2f0e83",
+    "inputs/programs.json": "d17306e67fd1034afaeddc6633b47678ab1cb65995e10242cb34598479503c42"
+  }
+}
